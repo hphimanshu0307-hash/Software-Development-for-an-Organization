@@ -1,6 +1,6 @@
 ![License: All Rights Reserved](https://img.shields.io/badge/license-All%20Rights%20Reserved-red)
 
-# Enterprise ERP System
+# ERP System
 
 This repository documents the design, development, and real-world deployment
 of a full-scale ERP system built for a 20+ year-old organization to manage
