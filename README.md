@@ -6,7 +6,7 @@ This repository documents the design, development, and real-world deployment
 of a full-scale ERP system built for a 20+ year-old organization to manage
 operations, personnel, compliance, and financial workflows.
 
-The system is actively used by approximately 50 users across departments
+The system is actively used by approximately 150+ users across departments
 and supports daily operational decision-making.
 
 ---
@@ -55,7 +55,7 @@ existing workflows.
 
 ## Impact
 
-- ~150 active users
+- 150+ active users
 - Deployed in a real organizational environment
 - Paid engagement
 - Improved coordination, visibility, and process reliability
